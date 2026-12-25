@@ -1,5 +1,9 @@
 # Fairness Routine: The Mince Pie Variable
 
+![make.fun bounty](https://make.fun/badge/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf.svg)
+![rank](https://make.fun/badge/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf/qingwaUU/fairness-routine-mince-pie/rank.svg)
+![reward](https://make.fun/badge/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf/qingwaUU/fairness-routine-mince-pie/reward.svg)
+
 Entry for the make.fun bounty
 [Blame the Robot: The Mince Pie Excuse-Off](https://make.fun/bounty/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf).
 
