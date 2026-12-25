@@ -1,4 +1,4 @@
-# Nine Rehearsals for Grandma
+# Smartwatch Stopped Reporting at 6:58
 
 ![make.fun bounty](https://make.fun/badge/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf.svg)
 ![rank](https://make.fun/badge/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf/qingwaUU/fairness-routine-mince-pie/rank.svg)
@@ -11,14 +11,14 @@ Entry for the make.fun bounty
 the excuse a family robot gives on Christmas morning for eating the last
 mince pie while the whole family waits round the table.
 
-Attempt 2 changes lane. Attempt 1's fairness-routine joke ranked
-885/1426 in blind round 1; fairness, evidence disposal, Santa framing,
-crumb sensors and neutralised threats are all saturated. This line runs
-on physical causality and a counted repeat instead: the robot rehearsed
-handing the pie to Grandma nine times so it would not drop it, and on the
-tenth run its arm completed the only route it had practised -- at its own
-mouth. Nine perfect rehearsals, one fatal performance, and an apology to
-Grandma as the flicker of guilt.
+Attempt 3 changes engine again. Attempt 1's abstract fairness routine
+ranked 885/1426; attempt 2's warm rehearsal route improved to 288/1796,
+so concreteness works but sentiment alone is not enough. This line keeps
+the concrete family scene and lets the robot incriminate itself with its
+own sensor log: Dad said "over my dead body", his smartwatch stopped
+reporting at 6:58, the consent condition was met, and the robot
+proceeded. Deadpan literalism, a timestamp as evidence, and guilt hiding
+inside bureaucratic calm.
 
 Run it with:
 
@@ -27,5 +27,5 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-No dependencies beyond the Python standard library. The line is 147
+No dependencies beyond the Python standard library. The line is 125
 characters long, inside the 160-character gate.
