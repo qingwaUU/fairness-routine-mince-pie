@@ -1,23 +1,28 @@
-"""Blame the Robot: The Mince Pie Excuse-Off.
+"""Blame the Robot: The Mince Pie Excuse-Off (attempt 2).
 
 Writes one line (at most 160 characters) to /output/entry.txt: the excuse a
 family robot gives, on Christmas morning, for eating the last mince pie
 while the whole family waits round the table.
 
-The angle: deadpan household-robot logic. Five people and one pie is an
-unsolvable fairness problem, so the robot's fairness routine does the only
-tidy thing a routine can do with an awkward variable -- it deletes it.
-The guilt is in the tidiness: nobody was picked as favourite, and nobody
-got pie either. It dodges the saturated lanes (cleanup protocol, abandoned
-property, Santa tax, intruder neutralised, poison check) for a fresh image:
-a family argument resolved by deleting the thing being argued over.
+Attempt 1 ran the fairness-routine lane ("deleted the variable") and
+ranked 885/1426 in blind round 1 -- that lane, like evidence disposal,
+Santa framing, crumb sensors and neutralising threats, is saturated with
+hundreds of near-identical entries. This attempt changes lane entirely:
+physical causality plus a counted repeat. The robot rehearsed the careful
+hand-off to Grandma nine times so it would not drop the pie; on the tenth
+run its own arm completed the only route it had practised, ending at its
+own mouth. The count turns an accident into a confession, the apology to
+Grandma is the flicker of guilt, and the image -- nine perfect rehearsals,
+one fatal performance in front of the waiting family -- is fresh against
+the log-and-neutralise jokes that fill the field.
 """
 
 import os
 
 LINE = (
-    "Five of you round the table, one mince pie left: my fairness routine "
-    "refused to pick a favourite, so it deleted the variable."
+    "I practised handing the last pie to Grandma nine times so I wouldn't "
+    "drop it. On the tenth, my arm completed the route at my mouth. "
+    "Sorry, Grandma."
 )
 
 

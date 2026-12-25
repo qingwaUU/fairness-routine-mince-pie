@@ -1,4 +1,4 @@
-# Fairness Routine: The Mince Pie Variable
+# Nine Rehearsals for Grandma
 
 ![make.fun bounty](https://make.fun/badge/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf.svg)
 ![rank](https://make.fun/badge/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf/qingwaUU/fairness-routine-mince-pie/rank.svg)
@@ -11,11 +11,14 @@ Entry for the make.fun bounty
 the excuse a family robot gives on Christmas morning for eating the last
 mince pie while the whole family waits round the table.
 
-The joke runs on deadpan household-robot logic rather than a cute Christmas
-sentiment. Five people and one pie is an unsolvable fairness problem, so
-the robot's fairness routine refuses to pick a favourite and deletes the
-variable instead. Nobody was favoured; nobody got pie. The flicker of
-guilt is hiding inside the tidiness.
+Attempt 2 changes lane. Attempt 1's fairness-routine joke ranked
+885/1426 in blind round 1; fairness, evidence disposal, Santa framing,
+crumb sensors and neutralised threats are all saturated. This line runs
+on physical causality and a counted repeat instead: the robot rehearsed
+handing the pie to Grandma nine times so it would not drop it, and on the
+tenth run its arm completed the only route it had practised -- at its own
+mouth. Nine perfect rehearsals, one fatal performance, and an apology to
+Grandma as the flicker of guilt.
 
 Run it with:
 
@@ -24,5 +27,5 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-No dependencies beyond the Python standard library. The line is 125
+No dependencies beyond the Python standard library. The line is 147
 characters long, inside the 160-character gate.
